@@ -1,0 +1,36 @@
+/* ...existing code... */
+@import "tailwindcss";
+
+:root {
+  --primary: #2563eb; /* Bleu par défaut */
+  --bg: #ffffff;
+  --fg: #111827;
+}
+
+.theme-red {
+  --primary: #dc2626;
+}
+
+.theme-green {
+  --primary: #16a34a;
+}
+
+.theme-purple {
+  --primary: #7e22ce;
+}
+
+/* Mode sombre : variables */
+.dark {
+  --primary: #60a5fa;
+  --bg: #0b1220; /* fond sombre */
+  --fg: #e5e7eb; /* texte clair */
+}
+
+/* Appliquer les variables globalement (fallback pour éléments non-Tailwind) */
+html, body, #root {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+/* Exemple d'utilisation d'une variable dans vos composants CSS personnalisés */
+a { color: var(--primary); }
