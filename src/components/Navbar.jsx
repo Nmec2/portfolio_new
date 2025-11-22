@@ -8,7 +8,7 @@ export default function Navbar() {
   return (
     <nav className="bg-white shadow fixed w-full z-50">
       <div className="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-        <h1 className="text-xl font-bold ">Mon Portfolio</h1>
+        <h1 className="text-xl font-bold ">ilias.dev</h1>
 
         {/* Hamburger + Toggle Mobile */}
         <div className="flex items-center gap-4 sm:hidden">
