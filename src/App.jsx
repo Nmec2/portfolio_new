@@ -8,13 +8,13 @@ export default function App() {
   return (
     <BrowserRouter>
       <Navbar />
-      <div className="p-6 max-w-4xl mx-auto">
+      <section className="p-6 max-w-4xl mx-auto">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/contact" element={<Contact />} />
         </Routes>
-      </div>
+      </section>
     </BrowserRouter>
   );
 }

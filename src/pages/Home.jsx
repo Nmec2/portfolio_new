@@ -1,16 +1,39 @@
-export default function Home() {
-  return (
-    <div className="min-h-screen flex flex-col justify-center items-center text-center">
-      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Salut, je suis Ilias</h2>
-      <p className="text-gray-700 text-base sm:text-lg md:text-xl mb-6">
-        Développeur web freelance spécialisé en React, Tailwind, Node & MongoDB.
-      </p>
+import { Suspense } from 'react';
+import { Canvas }  from '@react-three/fiber';
 
-      <a href="/projects" 
-         className="px-6 py-2 sm:px-8 sm:py-3 bg-blue-600 text-white rounded hover:bg-blue-700 transition" 
+import Loader from '../components/Loader';
+
+
+
+{/* className="absolute top-28 left-0 right-0 z-10 flex items center justify-center" */}
+
+const Home = () => {
+  return (
+    <section className="w-full h-screen flex flex-col justify-center items-center text-center relative">
+      {/* <article>
+        <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4">Salut, je suis Ilias</h2>
+        <p className=" text-base sm:text-lg md:text-xl mb-6">
+          Développeur web freelance spécialisé en React, Tailwind, Node & MongoDB.
+        </p>
+
+        <a href="/projects" 
+          className="px-6 py-2 sm:px-8 sm:py-3 bg-blue-600 rounded hover:bg-blue-700 transition " 
+        >
+        Voir mes projets →
+        </a>
+      </article> */}
+
+      <Canvas 
+        className="w-full h-screen bg-transparent"
+        camera={{ near: 0.1, far:1000 }}
       >
-       Voir mes projets →
-     </a>
-    </div>
+        {/* 3D content goes here */}
+        <Suspense fallback={ <Loader /> }>  
+
+        </Suspense>
+      </Canvas>  
+    </section>
   );
 }
+
+export default Home;
